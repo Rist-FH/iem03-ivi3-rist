@@ -1,0 +1,46 @@
+variable,wave,verfuegbar
+physact60,2001,ja
+drunk,2001,ja
+drink30d,2001,nein
+alc30d_2,2001,nein
+alcltm,2001,nein
+alcofreq,2001,ja
+sampleweights,2001,ja
+weight,2001,nein
+drunk (2018: drunkltm),2001,ja
+physact60,2006,ja
+drunk,2006,ja
+drink30d,2006,nein
+alc30d_2,2006,nein
+alcltm,2006,nein
+alcofreq,2006,nein
+sampleweights,2006,ja
+weight,2006,nein
+drunk (2018: drunkltm),2006,ja
+physact60,2010,ja
+drunk,2010,ja
+drink30d,2010,ja
+alc30d_2,2010,nein
+alcltm,2010,nein
+alcofreq,2010,nein
+sampleweights,2010,ja
+weight,2010,nein
+drunk (2018: drunkltm),2010,ja
+physact60,2014,ja
+drunk,2014,ja
+drink30d,2014,nein
+alc30d_2,2014,ja
+alcltm,2014,ja
+alcofreq,2014,nein
+sampleweights,2014,nein
+weight,2014,nein
+drunk (2018: drunkltm),2014,ja
+physact60,2018,ja
+drunk,2018,nein
+drink30d,2018,nein
+alc30d_2,2018,ja
+alcltm,2018,ja
+alcofreq,2018,nein
+sampleweights,2018,nein
+weight,2018,ja
+drunk (2018: drunkltm),2018,ja
