@@ -58,7 +58,7 @@ COUNTRIES = {
     826001: ('England', 'United Kingdom'), 826002: ('Schottland', 'United Kingdom'),
     826003: ('Wales', 'United Kingdom'), 840000: ('USA', 'United States'),
 }
-DRUNK_LABELS = {1: '1 = nie', 2: '2 = einmal', 3: '3 = 2–3-mal', 4: '4 = 4–10-mal', 5: '5 = mehr als 10-mal'}
+DRUNK_LABELS = {1: '1 = nie', 2: '2 = einmal', 3: '3 = 2-3-mal', 4: '4 = 4-10-mal', 5: '5 = mehr als 10-mal'}
 
 
 def to_numeric_safe(col):

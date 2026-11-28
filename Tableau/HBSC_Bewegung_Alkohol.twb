@@ -111,7 +111,7 @@
         </metadata-records>
       </connection>
       <aliases enabled='yes' />
-      <column caption='Anteil „schon einmal betrunken“' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
+      <column caption='Anteil &quot;schon einmal betrunken&quot;' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
       <column caption='Ø Bewegungstage pro Woche' datatype='real' default-format='n#,##0.00' name='[Calculation_1000000000000000002]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([sport_sum]) / SUM([n])' /></column>
       <column caption='Welle' datatype='string' name='[wave]' role='dimension' type='nominal' />
       <column caption='Ländercode' datatype='integer' name='[country_code]' role='dimension' type='ordinal' />
@@ -119,16 +119,16 @@
       <column caption='Staat (Karte)' datatype='string' name='[map_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
       <column caption='Geschlecht' datatype='string' name='[sex]' role='dimension' type='nominal' />
       <column caption='Altersgruppe' datatype='string' name='[age_group]' role='dimension' type='nominal' />
-      <column caption='Tage mit ≥ 60 Min. Bewegung (letzte 7 Tage)' datatype='integer' name='[sport_days]' role='dimension' type='quantitative' />
-      <column caption='Betrunken – Stufe (1–5)' datatype='integer' name='[drunk_lifetime]' role='dimension' type='ordinal' />
-      <column caption='Betrunken – Skala' datatype='string' name='[drunk_label]' role='dimension' type='nominal' />
+      <column caption='Tage mit &gt;= 60 Min. Bewegung (letzte 7 Tage)' datatype='integer' name='[sport_days]' role='dimension' type='quantitative' />
+      <column caption='Betrunken - Stufe (1-5)' datatype='integer' name='[drunk_lifetime]' role='dimension' type='ordinal' />
+      <column caption='Betrunken - Skala' datatype='string' name='[drunk_label]' role='dimension' type='nominal' />
       <column caption='Vollständige Zeitreihe (0/1)' datatype='integer' name='[in_trend]' role='dimension' type='ordinal' />
       <column caption='Befragte' datatype='integer' name='[n]' role='measure' type='quantitative' />
       <column caption='Befragte schon betrunken' datatype='integer' name='[n_drunk]' role='measure' type='quantitative' />
       <column caption='Summe Bewegungstage' datatype='integer' name='[sport_sum]' role='measure' type='quantitative' />
       <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
-    <datasource caption='HBSC Trend 2001–2018 (30 Länder)' inline='true' name='federated.yr3xkxwnrek8pk3yr9oudocuzren' version='18.1'>
+    <datasource caption='HBSC Trend 2001-2018 (30 Länder)' inline='true' name='federated.yr3xkxwnrek8pk3yr9oudocuzren' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='hbsc_trend' name='textscan.un5z3jqip98q1zxoi65fdhjk1eyy'>
@@ -198,7 +198,7 @@
       <column caption='Befragte' datatype='integer' name='[n]' role='measure' type='quantitative' />
       <column caption='Ø Bewegungstage pro Woche' datatype='real' name='[sport_mean]' role='measure' type='quantitative' />
       <column caption='Linie' datatype='string' name='[linie]' role='dimension' type='nominal' />
-      <column caption='Anteil „schon einmal betrunken“' datatype='real' name='[drunk_share]' role='measure' type='quantitative' />
+      <column caption='Anteil &quot;schon einmal betrunken&quot;' datatype='real' name='[drunk_share]' role='measure' type='quantitative' />
       <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='HBSC Datensatzgröße' inline='true' name='federated.37q9ah8rvhs1k3aq6l6gt6mjxk87' version='18.1'>
@@ -385,17 +385,17 @@
         <param name='target' value='5 · F3 Länder 2018' />
       </command>
     </action>
-    <action caption='Hervorheben (6 · F4 Entwicklung 2001–2018)' name='[Action_TGIQHG9JRSNVNQ65QDF1RCAVIQK2919A]'>
+    <action caption='Hervorheben (6 · F4 Entwicklung 2001-2018)' name='[Action_TGIQHG9JRSNVNQ65QDF1RCAVIQK2919A]'>
       <activation type='on-select' />
-      <source dashboard='6 · F4 Entwicklung 2001–2018' type='sheet' />
+      <source dashboard='6 · F4 Entwicklung 2001-2018' type='sheet' />
       <command command='tsc:brush'>
         <param name='special-fields' value='all' />
-        <param name='target' value='6 · F4 Entwicklung 2001–2018' />
+        <param name='target' value='6 · F4 Entwicklung 2001-2018' />
       </command>
     </action>
   </actions>
   <worksheets>
-    <worksheet name='Datensatz – Befragte je Welle'>
+    <worksheet name='Datensatz - Befragte je Welle'>
       <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Befragte je Welle: </run><run fontsize='15' bold='true' fontcolor='#1f77b4'>verwendet</run><run fontsize='15' bold='true' fontcolor='#333333'> vs. </run><run fontsize='15' bold='true' fontcolor='#b0b0b0'>ausgeschlossen</run></formatted-text></title></layout-options>
       <table>
         <view>
@@ -426,7 +426,7 @@
         <cols>[federated.37q9ah8rvhs1k3aq6l6gt6mjxk87].[none:wave:nk]</cols>
       </table>
     </worksheet>
-    <worksheet name='Datensatz – Größe je Welle'>
+    <worksheet name='Datensatz - Größe je Welle'>
       <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Größe des Datensatzes je Welle</run></formatted-text></title></layout-options>
       <table>
         <view>
@@ -457,7 +457,7 @@
         <cols>[federated.37q9ah8rvhs1k3aq6l6gt6mjxk87].[none:wave:nk]</cols>
       </table>
     </worksheet>
-    <worksheet name='Datensatz – Variablen je Welle'>
+    <worksheet name='Datensatz - Variablen je Welle'>
       <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Welche Variable gibt es in welcher Welle?</run></formatted-text></title></layout-options>
       <table>
         <view>
@@ -488,7 +488,7 @@
         <cols>[federated.x272hpoevb9ooaedoecve6pr5n8i].[none:wave:nk]</cols>
       </table>
     </worksheet>
-    <worksheet name='Datensatz – Attributtypen'>
+    <worksheet name='Datensatz - Attributtypen'>
       <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Attributtypen des finalen Datensatzes (Wertebereich in der Zelle)</run></formatted-text></title></layout-options>
       <table>
         <view>
@@ -521,20 +521,20 @@
         <cols />
       </table>
     </worksheet>
-    <worksheet name='F1 – Anteil nach Bewegungstagen'>
-      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>F1: Anteil „schon einmal betrunken“ nach Anzahl Bewegungstage</run></formatted-text></title></layout-options>
+    <worksheet name='F1 - Anteil nach Bewegungstagen'>
+      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>F1: Anteil &quot;schon einmal betrunken&quot; nach Anzahl Bewegungstage</run></formatted-text></title></layout-options>
       <table>
         <view>
           <datasources><datasource caption='HBSC Befragte (aggregiert)' name='federated.hbrpoig8f1cbfno6b9m80o2rak1v' /></datasources>
           
           <datasource-dependencies datasource='federated.hbrpoig8f1cbfno6b9m80o2rak1v'>
-            <column caption='Anteil „schon einmal betrunken“' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
+            <column caption='Anteil &quot;schon einmal betrunken&quot;' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
             <column caption='Altersgruppe' datatype='string' name='[age_group]' role='dimension' type='nominal' />
             <column caption='Land' datatype='string' name='[country]' role='dimension' type='nominal' />
             <column caption='Befragte' datatype='integer' name='[n]' role='measure' type='quantitative' />
             <column caption='Befragte schon betrunken' datatype='integer' name='[n_drunk]' role='measure' type='quantitative' />
             <column caption='Geschlecht' datatype='string' name='[sex]' role='dimension' type='nominal' />
-            <column caption='Tage mit ≥ 60 Min. Bewegung (letzte 7 Tage)' datatype='integer' name='[sport_days]' role='dimension' type='quantitative' />
+            <column caption='Tage mit &gt;= 60 Min. Bewegung (letzte 7 Tage)' datatype='integer' name='[sport_days]' role='dimension' type='quantitative' />
             <column caption='Welle' datatype='string' name='[wave]' role='dimension' type='nominal' />
             <column-instance column='[wave]' derivation='None' name='[none:wave:nk]' pivot='key' type='nominal' />
             <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
@@ -560,8 +560,8 @@
         <cols>[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:sport_days:qk]</cols>
       </table>
     </worksheet>
-    <worksheet name='F1 – Befragte je Bewegungstag'>
-      <layout-options><title><formatted-text><run fontsize='10' fontcolor='#666666' bold='true'>Fallzahl je Stufe – alle Stufen sind gut besetzt</run></formatted-text></title></layout-options>
+    <worksheet name='F1 - Befragte je Bewegungstag'>
+      <layout-options><title><formatted-text><run fontsize='10' fontcolor='#666666' bold='true'>Fallzahl je Stufe - alle Stufen sind gut besetzt</run></formatted-text></title></layout-options>
       <table>
         <view>
           <datasources><datasource caption='HBSC Befragte (aggregiert)' name='federated.hbrpoig8f1cbfno6b9m80o2rak1v' /></datasources>
@@ -571,7 +571,7 @@
             <column caption='Land' datatype='string' name='[country]' role='dimension' type='nominal' />
             <column caption='Befragte' datatype='integer' name='[n]' role='measure' type='quantitative' />
             <column caption='Geschlecht' datatype='string' name='[sex]' role='dimension' type='nominal' />
-            <column caption='Tage mit ≥ 60 Min. Bewegung (letzte 7 Tage)' datatype='integer' name='[sport_days]' role='dimension' type='quantitative' />
+            <column caption='Tage mit &gt;= 60 Min. Bewegung (letzte 7 Tage)' datatype='integer' name='[sport_days]' role='dimension' type='quantitative' />
             <column caption='Welle' datatype='string' name='[wave]' role='dimension' type='nominal' />
             <column-instance column='[wave]' derivation='None' name='[none:wave:nk]' pivot='key' type='nominal' />
             <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
@@ -597,20 +597,20 @@
         <cols>[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:sport_days:qk]</cols>
       </table>
     </worksheet>
-    <worksheet name='F2 – Alter und Geschlecht'>
-      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>F2: Anteil „schon einmal betrunken“ nach Bewegungstagen – </run><run fontsize='15' bold='true' fontcolor='#1f77b4'>Jungen</run><run fontsize='15' bold='true' fontcolor='#333333'> vs. </run><run fontsize='15' bold='true' fontcolor='#d95f02'>Mädchen</run><run fontsize='15' bold='true' fontcolor='#333333'>, je Altersgruppe</run></formatted-text></title></layout-options>
+    <worksheet name='F2 - Alter und Geschlecht'>
+      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>F2: Anteil &quot;schon einmal betrunken&quot; nach Bewegungstagen - </run><run fontsize='15' bold='true' fontcolor='#1f77b4'>Jungen</run><run fontsize='15' bold='true' fontcolor='#333333'> vs. </run><run fontsize='15' bold='true' fontcolor='#d95f02'>Mädchen</run><run fontsize='15' bold='true' fontcolor='#333333'>, je Altersgruppe</run></formatted-text></title></layout-options>
       <table>
         <view>
           <datasources><datasource caption='HBSC Befragte (aggregiert)' name='federated.hbrpoig8f1cbfno6b9m80o2rak1v' /></datasources>
           
           <datasource-dependencies datasource='federated.hbrpoig8f1cbfno6b9m80o2rak1v'>
-            <column caption='Anteil „schon einmal betrunken“' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
+            <column caption='Anteil &quot;schon einmal betrunken&quot;' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
             <column caption='Altersgruppe' datatype='string' name='[age_group]' role='dimension' type='nominal' />
             <column caption='Land' datatype='string' name='[country]' role='dimension' type='nominal' />
             <column caption='Befragte' datatype='integer' name='[n]' role='measure' type='quantitative' />
             <column caption='Befragte schon betrunken' datatype='integer' name='[n_drunk]' role='measure' type='quantitative' />
             <column caption='Geschlecht' datatype='string' name='[sex]' role='dimension' type='nominal' />
-            <column caption='Tage mit ≥ 60 Min. Bewegung (letzte 7 Tage)' datatype='integer' name='[sport_days]' role='dimension' type='quantitative' />
+            <column caption='Tage mit &gt;= 60 Min. Bewegung (letzte 7 Tage)' datatype='integer' name='[sport_days]' role='dimension' type='quantitative' />
             <column caption='Welle' datatype='string' name='[wave]' role='dimension' type='nominal' />
             <column-instance column='[wave]' derivation='None' name='[none:wave:nk]' pivot='key' type='nominal' />
             <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
@@ -636,14 +636,14 @@
         <cols>([federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:age_group:nk] / [federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:sport_days:qk])</cols>
       </table>
     </worksheet>
-    <worksheet name='F3 – Länder Streudiagramm'>
-      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>F3: Länder und Regionen – Ø Bewegung vs. Anteil „schon einmal betrunken“ (2018: r = 0,18)</run></formatted-text></title></layout-options>
+    <worksheet name='F3 - Länder Streudiagramm'>
+      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>F3: Länder und Regionen - Ø Bewegung vs. Anteil &quot;schon einmal betrunken&quot; (2018: r = 0,18)</run></formatted-text></title></layout-options>
       <table>
         <view>
           <datasources><datasource caption='HBSC Befragte (aggregiert)' name='federated.hbrpoig8f1cbfno6b9m80o2rak1v' /></datasources>
           
           <datasource-dependencies datasource='federated.hbrpoig8f1cbfno6b9m80o2rak1v'>
-            <column caption='Anteil „schon einmal betrunken“' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
+            <column caption='Anteil &quot;schon einmal betrunken&quot;' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
             <column caption='Ø Bewegungstage pro Woche' datatype='real' default-format='n#,##0.00' name='[Calculation_1000000000000000002]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([sport_sum]) / SUM([n])' /></column>
             <column caption='Altersgruppe' datatype='string' name='[age_group]' role='dimension' type='nominal' />
             <column caption='Land' datatype='string' name='[country]' role='dimension' type='nominal' />
@@ -679,14 +679,14 @@
         <cols>[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[usr:Calculation_1000000000000000002:qk]</cols>
       </table>
     </worksheet>
-    <worksheet name='F3 – Karte'>
-      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Anteil „schon einmal betrunken“ je Staat</run></formatted-text></title></layout-options>
+    <worksheet name='F3 - Karte'>
+      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Anteil &quot;schon einmal betrunken&quot; je Staat</run></formatted-text></title></layout-options>
       <table>
         <view>
           <datasources><datasource caption='HBSC Befragte (aggregiert)' name='federated.hbrpoig8f1cbfno6b9m80o2rak1v' /></datasources>
           <mapsources><mapsource name='Tableau' /></mapsources>
           <datasource-dependencies datasource='federated.hbrpoig8f1cbfno6b9m80o2rak1v'>
-            <column caption='Anteil „schon einmal betrunken“' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
+            <column caption='Anteil &quot;schon einmal betrunken&quot;' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
             <column caption='Altersgruppe' datatype='string' name='[age_group]' role='dimension' type='nominal' />
             <column caption='Staat (Karte)' datatype='string' name='[map_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
             <column caption='Befragte' datatype='integer' name='[n]' role='measure' type='quantitative' />
@@ -716,11 +716,11 @@
         <cols>[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[Longitude (generated)]</cols>
       </table>
     </worksheet>
-    <worksheet name='F4 – Trend Bewegung'>
-      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Ø Bewegungstage pro Woche – </run><run fontsize='15' bold='true' fontcolor='#d62728'>Ø aller 30 Länder</run><run fontsize='15' bold='true' fontcolor='#333333'> vs. einzelne Länder</run></formatted-text></title></layout-options>
+    <worksheet name='F4 - Trend Bewegung'>
+      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Ø Bewegungstage pro Woche - </run><run fontsize='15' bold='true' fontcolor='#d62728'>Ø aller 30 Länder</run><run fontsize='15' bold='true' fontcolor='#333333'> vs. einzelne Länder</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='HBSC Trend 2001–2018 (30 Länder)' name='federated.yr3xkxwnrek8pk3yr9oudocuzren' /></datasources>
+          <datasources><datasource caption='HBSC Trend 2001-2018 (30 Länder)' name='federated.yr3xkxwnrek8pk3yr9oudocuzren' /></datasources>
           
           <datasource-dependencies datasource='federated.yr3xkxwnrek8pk3yr9oudocuzren'>
             <column caption='Beschriftung Ø Bewegung' datatype='real' default-format='n#,##0.00' name='[Calculation_2000000000000000002]' role='measure' type='quantitative'><calculation class='tableau' formula='IF [linie] &lt;&gt; &apos;Einzelnes Land&apos; THEN [sport_mean] END' /></column>
@@ -751,16 +751,16 @@
         <cols>[federated.yr3xkxwnrek8pk3yr9oudocuzren].[none:wave:nk]</cols>
       </table>
     </worksheet>
-    <worksheet name='F4 – Trend Betrunken'>
-      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Anteil „schon einmal betrunken“ – </run><run fontsize='15' bold='true' fontcolor='#d62728'>Ø aller 30 Länder</run><run fontsize='15' bold='true' fontcolor='#333333'> vs. einzelne Länder</run></formatted-text></title></layout-options>
+    <worksheet name='F4 - Trend Betrunken'>
+      <layout-options><title><formatted-text><run fontsize='15' bold='true' fontcolor='#333333'>Anteil &quot;schon einmal betrunken&quot; - </run><run fontsize='15' bold='true' fontcolor='#d62728'>Ø aller 30 Länder</run><run fontsize='15' bold='true' fontcolor='#333333'> vs. einzelne Länder</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='HBSC Trend 2001–2018 (30 Länder)' name='federated.yr3xkxwnrek8pk3yr9oudocuzren' /></datasources>
+          <datasources><datasource caption='HBSC Trend 2001-2018 (30 Länder)' name='federated.yr3xkxwnrek8pk3yr9oudocuzren' /></datasources>
           
           <datasource-dependencies datasource='federated.yr3xkxwnrek8pk3yr9oudocuzren'>
             <column caption='Beschriftung Ø Anteil' datatype='real' default-format='p0.0%' name='[Calculation_2000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='IF [linie] &lt;&gt; &apos;Einzelnes Land&apos; THEN [drunk_share] END' /></column>
             <column caption='Land' datatype='string' name='[country]' role='dimension' type='nominal' />
-            <column caption='Anteil „schon einmal betrunken“' datatype='real' name='[drunk_share]' role='measure' type='quantitative' />
+            <column caption='Anteil &quot;schon einmal betrunken&quot;' datatype='real' name='[drunk_share]' role='measure' type='quantitative' />
             <column caption='Linie' datatype='string' name='[linie]' role='dimension' type='nominal' />
             <column caption='Welle' datatype='string' name='[wave]' role='dimension' type='nominal' />
             <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
@@ -794,12 +794,12 @@
       <datasources />
       <zones>
         <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0' />
-                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>HBSC – Bewegung und Alkohol bei Jugendlichen (2001–2018)</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>WHO-Studie „Health Behaviour in School-aged Children“ · 11-, 13- und 15-Jährige in Europa und Nordamerika</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
-        <zone forceUpdate='true' h='87500' w='35443' x='1266' y='11310' id='4' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Worum geht es?&#10;</run><run fontsize='12' fontcolor='#333333'>Schülerbefragung der WHO-Studie HBSC. Pro Zeile eine befragte Person mit rund 120–170 Fragen zu Ernährung, Bewegung, Medienkonsum, Rauchen, Alkohol, Cannabis, Wohlbefinden und Schule. Die Studie läuft alle 4 Jahre; verfügbar sind die Wellen 2001/02, 2006, 2010, 2014 und 2018.&#10;&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>Quelle: </run><run fontsize='10' fontcolor='#555555'>Daten per E-Mail angefragt über data-browser.hbsc.org&#10;&#10;</run><run fontsize='14' bold='true' fontcolor='#333333'>Kennzahlen&#10;</run><run fontsize='20' bold='true' fontcolor='#1f77b4'>1.040.015</run><run fontsize='12' fontcolor='#333333'>  Befragte in 5 Wellen&#10;</run><run fontsize='20' bold='true' fontcolor='#1f77b4'>948.095</run><run fontsize='12' fontcolor='#333333'>  mit gültigen Kernangaben (91.920 ausgeschlossen)&#10;</run><run fontsize='20' bold='true' fontcolor='#1f77b4'>47</run><run fontsize='12' fontcolor='#333333'>  Länder/Regionen · 44 Spalten in allen Wellen gleich&#10;&#10;</run><run fontsize='14' bold='true' fontcolor='#333333'>Verwendete Variablen&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>• Sport – physact60: </run><run fontsize='12' fontcolor='#333333'>An wie vielen der letzten 7 Tage mind. 60 Min. aktiv? (0–7 Tage)&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>• Alkohol – drunk (2018: drunkltm): </run><run fontsize='12' fontcolor='#333333'>Schon einmal richtig betrunken? (1 = nie … 5 = &gt;10-mal)&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>• Alkohol ergänzend – alc30d_2 / drink30d: </run><run fontsize='12' fontcolor='#333333'>Alkohol an wie vielen der letzten 30 Tage?&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>• Kontext – sex, age, agecat, countryno: </run><run fontsize='12' fontcolor='#333333'>Geschlecht, Alter, Altersgruppe, Land&#10;&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>Datenqualität: </run><run fontsize='10' fontcolor='#555555'>Trennzeichen (, vs. ;), BOM in 2018, GROSSSCHREIBUNG 2014 und Variablennamen unterscheiden sich; 2018 enthält leere Felder als Leerzeichen und den Sondercode -99 (697 Zeilen bei drunkltm). Fehlende/ungültige Werte werden ausgeschlossen, nicht als „nie“ gewertet.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
-        <zone h='42857' w='29747' x='37658' y='11310' id='5' name='Datensatz – Befragte je Welle'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
-        <zone h='43452' w='29747' x='37658' y='55357' id='6' name='Datensatz – Größe je Welle'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
-        <zone h='47619' w='30380' x='68354' y='11310' id='7' name='Datensatz – Variablen je Welle'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
-        <zone h='38690' w='30380' x='68354' y='60119' id='8' name='Datensatz – Attributtypen'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>HBSC - Bewegung und Alkohol bei Jugendlichen (2001-2018)</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>WHO-Studie &quot;Health Behaviour in School-aged Children&quot; · 11-, 13- und 15-Jährige in Europa und Nordamerika</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
+        <zone forceUpdate='true' h='87500' w='35443' x='1266' y='11310' id='4' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Worum geht es?&#10;</run><run fontsize='12' fontcolor='#333333'>Schülerbefragung der WHO-Studie HBSC. Pro Zeile eine befragte Person mit rund 120-170 Fragen zu Ernährung, Bewegung, Medienkonsum, Rauchen, Alkohol, Cannabis, Wohlbefinden und Schule. Die Studie läuft alle 4 Jahre; verfügbar sind die Wellen 2001/02, 2006, 2010, 2014 und 2018.&#10;&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>Quelle: </run><run fontsize='10' fontcolor='#555555'>Daten per E-Mail angefragt über data-browser.hbsc.org&#10;&#10;</run><run fontsize='14' bold='true' fontcolor='#333333'>Kennzahlen&#10;</run><run fontsize='20' bold='true' fontcolor='#1f77b4'>1.040.015</run><run fontsize='12' fontcolor='#333333'>  Befragte in 5 Wellen&#10;</run><run fontsize='20' bold='true' fontcolor='#1f77b4'>948.095</run><run fontsize='12' fontcolor='#333333'>  mit gültigen Kernangaben (91.920 ausgeschlossen)&#10;</run><run fontsize='20' bold='true' fontcolor='#1f77b4'>47</run><run fontsize='12' fontcolor='#333333'>  Länder/Regionen · 44 Spalten in allen Wellen gleich&#10;&#10;</run><run fontsize='14' bold='true' fontcolor='#333333'>Verwendete Variablen&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>- Sport - physact60: </run><run fontsize='12' fontcolor='#333333'>An wie vielen der letzten 7 Tage mind. 60 Min. aktiv? (0-7 Tage)&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>- Alkohol - drunk (2018: drunkltm): </run><run fontsize='12' fontcolor='#333333'>Schon einmal richtig betrunken? (1 = nie ... 5 = &gt;10-mal)&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>- Alkohol ergänzend - alc30d_2 / drink30d: </run><run fontsize='12' fontcolor='#333333'>Alkohol an wie vielen der letzten 30 Tage?&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>- Kontext - sex, age, agecat, countryno: </run><run fontsize='12' fontcolor='#333333'>Geschlecht, Alter, Altersgruppe, Land&#10;&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>Datenqualität: </run><run fontsize='10' fontcolor='#555555'>Trennzeichen (, vs. ;), BOM in 2018, GROSSSCHREIBUNG 2014 und Variablennamen unterscheiden sich; 2018 enthält leere Felder als Leerzeichen und den Sondercode -99 (697 Zeilen bei drunkltm). Fehlende/ungültige Werte werden ausgeschlossen, nicht als &quot;nie&quot; gewertet.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+        <zone h='42857' w='29747' x='37658' y='11310' id='5' name='Datensatz - Befragte je Welle'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+        <zone h='43452' w='29747' x='37658' y='55357' id='6' name='Datensatz - Größe je Welle'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+        <zone h='47619' w='30380' x='68354' y='11310' id='7' name='Datensatz - Variablen je Welle'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+        <zone h='38690' w='30380' x='68354' y='60119' id='8' name='Datensatz - Attributtypen'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
       </zones>
     </dashboard>
     <dashboard name='2 · Fragen und Aufbereitung'>
@@ -808,12 +808,12 @@
       <datasources />
       <zones>
         <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0' />
-                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>Fragestellungen, Aufgaben und Datenaufbereitung</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>Wie hängen körperliche Aktivität (letzte Woche) und jemals erlebte Betrunkenheit (ganzes Leben) zusammen? – kein Ursache-Wirkungs-Schluss</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
-        <zone forceUpdate='true' h='20833' w='48101' x='1266' y='11310' id='4' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#1f77b4'>F1  </run><run fontsize='12' fontcolor='#333333' bold='true'>Wie verändert sich der Anteil „schon einmal betrunken“ über 0 bis 7 Bewegungstage?&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Abstrakte Aufgabe: </run><run fontsize='10' fontcolor='#555555'>Zusammenhang erkennen, Verteilung vergleichen&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Warum visuell? </run><run fontsize='10' fontcolor='#555555'>Kurve zeigt Form des Zusammenhangs und Abweichungen an den Rändern.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>Fragestellungen, Aufgaben und Datenaufbereitung</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>Wie hängen körperliche Aktivität (letzte Woche) und jemals erlebte Betrunkenheit (ganzes Leben) zusammen? - kein Ursache-Wirkungs-Schluss</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
+        <zone forceUpdate='true' h='20833' w='48101' x='1266' y='11310' id='4' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#1f77b4'>F1  </run><run fontsize='12' fontcolor='#333333' bold='true'>Wie verändert sich der Anteil &quot;schon einmal betrunken&quot; über 0 bis 7 Bewegungstage?&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Abstrakte Aufgabe: </run><run fontsize='10' fontcolor='#555555'>Zusammenhang erkennen, Verteilung vergleichen&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Warum visuell? </run><run fontsize='10' fontcolor='#555555'>Kurve zeigt Form des Zusammenhangs und Abweichungen an den Rändern.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
         <zone forceUpdate='true' h='20833' w='48101' x='1266' y='33214' id='5' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#1f77b4'>F2  </run><run fontsize='12' fontcolor='#333333' bold='true'>Unterscheidet sich der Verlauf zwischen 11-, 13- und 15-Jährigen sowie Jungen und Mädchen?&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Abstrakte Aufgabe: </run><run fontsize='10' fontcolor='#555555'>Teilgruppen vergleichen&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Warum visuell? </run><run fontsize='10' fontcolor='#555555'>Gleich skalierte Panels machen Gruppenunterschiede und Wechselwirkungen sichtbar.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
         <zone forceUpdate='true' h='20833' w='48101' x='1266' y='55119' id='6' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#1f77b4'>F3  </run><run fontsize='12' fontcolor='#333333' bold='true'>Welche Länder liegen 2018 bei Ø Bewegung und Anteil betrunken nahe beieinander, welche weichen ab?&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Abstrakte Aufgabe: </run><run fontsize='10' fontcolor='#555555'>Objekte vergleichen, Gruppen und Ausreißer finden&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Warum visuell? </run><run fontsize='10' fontcolor='#555555'>Streudiagramm zeigt beide Merkmale, Streuung und Fallzahl.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
         <zone forceUpdate='true' h='20833' w='48101' x='1266' y='77024' id='7' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#1f77b4'>F4  </run><run fontsize='12' fontcolor='#333333' bold='true'>Wie verändern sich Bewegung und Anteil betrunken von 2001 bis 2018? Verlaufen Länder ähnlich?&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Abstrakte Aufgabe: </run><run fontsize='10' fontcolor='#555555'>Zeitliche Trends vergleichen&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Warum visuell? </run><run fontsize='10' fontcolor='#555555'>Zeitreihen je Land zeigen Richtung, Stärke und Unterschiede.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
-        <zone forceUpdate='true' h='87500' w='48101' x='50633' y='11310' id='8' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Datentransformation&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>1. Wellen zusammenführen: </run><run fontsize='12' fontcolor='#333333'>fünf CSV-Dateien untereinander angehängt (jede Welle befragt andere Jugendliche, keine Verknüpfung über IDs); drunk heißt 2018 drunkltm.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>2. Werte vereinheitlichen: </run><run fontsize='12' fontcolor='#333333'>Leerzeichen, leere Felder und -99 = fehlend; nur gültige Codes (Bewegung 0–7, Betrunkenheit 1–5, Alter 1–3, Geschlecht 1–2); Ländercodes → Namen.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>3. Filtern: </run><run fontsize='12' fontcolor='#333333'>nur Zeilen mit allen vier Kernmerkmalen und bekanntem Land; drunk_ever = 1 ab mindestens einmal betrunken.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>4. Detailgrad: </run><run fontsize='12' fontcolor='#333333'>Personenebene für F1/F2, Aggregate je Land/Jahr (F3) und Land/Jahr/Altersgruppe (F4, nur vollständige Zeitreihen). Anteile und Mittelwerte ungewichtet.&#10;&#10;</run><run fontsize='14' bold='true' fontcolor='#333333'>Semantische Strukturen&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>• Temporal: </run><run fontsize='12' fontcolor='#333333'>wave 2001 → 2018, Wiederholungsbefragung (kein Panel).&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>• Geografisch: </run><run fontsize='12' fontcolor='#333333'>47 Länder/Regionen; 30 mit vollständiger Zeitreihe → Karte und Trendvergleich.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>• Hierarchisch: </run><run fontsize='12' fontcolor='#333333'>Belgien (flämisch/französisch), Großbritannien (England, Schottland, Wales); wave &gt; country &gt; age_group &gt; sex.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>• Geordnet: </run><run fontsize='12' fontcolor='#333333'>age_group (11 &lt; 13 &lt; 15), sport_days (0–7), drunk_lifetime (1–5).&#10;&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Für Tableau: </run><run fontsize='10' fontcolor='#555555'>Die Personendaten sind auf Zellen (Welle × Land × Geschlecht × Alter × Bewegungstage × Stufe) mit Fallzahl n verdichtet; Anteil = SUM(n_drunk)/SUM(n), Ø Bewegung = SUM(sport_sum)/SUM(n) – identisch zu pandas.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+        <zone forceUpdate='true' h='87500' w='48101' x='50633' y='11310' id='8' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Datentransformation&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>1. Wellen zusammenführen: </run><run fontsize='12' fontcolor='#333333'>fünf CSV-Dateien untereinander angehängt (jede Welle befragt andere Jugendliche, keine Verknüpfung über IDs); drunk heißt 2018 drunkltm.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>2. Werte vereinheitlichen: </run><run fontsize='12' fontcolor='#333333'>Leerzeichen, leere Felder und -99 = fehlend; nur gültige Codes (Bewegung 0-7, Betrunkenheit 1-5, Alter 1-3, Geschlecht 1-2); Ländercodes -&gt; Namen.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>3. Filtern: </run><run fontsize='12' fontcolor='#333333'>nur Zeilen mit allen vier Kernmerkmalen und bekanntem Land; drunk_ever = 1 ab mindestens einmal betrunken.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>4. Detailgrad: </run><run fontsize='12' fontcolor='#333333'>Personenebene für F1/F2, Aggregate je Land/Jahr (F3) und Land/Jahr/Altersgruppe (F4, nur vollständige Zeitreihen). Anteile und Mittelwerte ungewichtet.&#10;&#10;</run><run fontsize='14' bold='true' fontcolor='#333333'>Semantische Strukturen&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>- Temporal: </run><run fontsize='12' fontcolor='#333333'>wave 2001 -&gt; 2018, Wiederholungsbefragung (kein Panel).&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>- Geografisch: </run><run fontsize='12' fontcolor='#333333'>47 Länder/Regionen; 30 mit vollständiger Zeitreihe -&gt; Karte und Trendvergleich.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>- Hierarchisch: </run><run fontsize='12' fontcolor='#333333'>Belgien (flämisch/französisch), Großbritannien (England, Schottland, Wales); wave &gt; country &gt; age_group &gt; sex.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>- Geordnet: </run><run fontsize='12' fontcolor='#333333'>age_group (11 &lt; 13 &lt; 15), sport_days (0-7), drunk_lifetime (1-5).&#10;&#10;</run><run fontsize='10' fontcolor='#555555' bold='true'>Für Tableau: </run><run fontsize='10' fontcolor='#555555'>Die Personendaten sind auf Zellen (Welle x Land x Geschlecht x Alter x Bewegungstage x Stufe) mit Fallzahl n verdichtet; Anteil = SUM(n_drunk)/SUM(n), Ø Bewegung = SUM(sport_sum)/SUM(n) - identisch zu pandas.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
       </zones>
     </dashboard>
     <dashboard name='3 · F1 Bewegung und Alkohol'>
@@ -831,15 +831,15 @@
           </datasource-dependencies>
       <zones>
         <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0' />
-                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>F1 · Mehr Bewegung, weniger Alkohol? Nur leicht – und U-förmig</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>Anteil der Jugendlichen, die schon einmal betrunken waren, nach Tagen mit ≥ 60 Min. Bewegung (alle Wellen, alle Länder)</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
-        <zone h='55952' w='70886' x='1266' y='11310' id='4' name='F1 – Anteil nach Bewegungstagen'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
-        <zone h='30357' w='70886' x='1266' y='68452' id='5' name='F1 – Befragte je Bewegungstag'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>F1 · Mehr Bewegung, weniger Alkohol? Nur leicht - und U-förmig</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>Anteil der Jugendlichen, die schon einmal betrunken waren, nach Tagen mit &gt;= 60 Min. Bewegung (alle Wellen, alle Länder)</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
+        <zone h='55952' w='70886' x='1266' y='11310' id='4' name='F1 - Anteil nach Bewegungstagen'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+        <zone h='30357' w='70886' x='1266' y='68452' id='5' name='F1 - Befragte je Bewegungstag'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
         <zone forceUpdate='true' h='3571' w='25316' x='73418' y='11310' id='6' type-v2='text'><formatted-text><run fontsize='12' bold='true' fontcolor='#333333'>Filter (wirken auch auf F2)</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
-        <zone h='6905' w='25316' x='73418' y='15238' id='7' mode='checkdropdown' name='F1 – Anteil nach Bewegungstagen' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:wave:nk]' type-v2='filter' values='database' />
-        <zone h='6905' w='25316' x='73418' y='22619' id='8' mode='checkdropdown' name='F1 – Anteil nach Bewegungstagen' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:country:nk]' type-v2='filter' values='database' />
-        <zone h='6905' w='25316' x='73418' y='30000' id='9' mode='checkdropdown' name='F1 – Anteil nach Bewegungstagen' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:sex:nk]' type-v2='filter' values='database' />
-        <zone h='6905' w='25316' x='73418' y='37381' id='10' mode='checkdropdown' name='F1 – Anteil nach Bewegungstagen' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:age_group:nk]' type-v2='filter' values='database' />
-        <zone forceUpdate='true' h='52976' w='25316' x='73418' y='45833' id='11' type-v2='text'><formatted-text><run fontsize='13' bold='true' fontcolor='#333333'>Was zeigt die Grafik?&#10;</run><run fontsize='12' fontcolor='#333333'>Der Anteil sinkt von </run><run fontsize='12' fontcolor='#333333' bold='true'>28 % bei 0 Tagen</run><run fontsize='12' fontcolor='#333333'> auf </run><run fontsize='12' fontcolor='#333333' bold='true'>20–21 % bei 5–6 Tagen</run><run fontsize='12' fontcolor='#333333'> und steigt bei </run><run fontsize='12' fontcolor='#333333' bold='true'>7 Tagen wieder auf 22 %</run><run fontsize='12' fontcolor='#333333'>.&#10;&#10;Der Zusammenhang ist nicht gleichmäßig, sondern leicht </run><run fontsize='12' fontcolor='#333333' bold='true'>U-förmig</run><run fontsize='12' fontcolor='#333333'>: Wer gar nicht und wer jeden Tag aktiv ist, war häufiger schon betrunken als die Gruppe dazwischen.&#10;&#10;Die grauen Balken zeigen: alle Stufen sind mit vielen Befragten belegt – kein Zufall kleiner Gruppen.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+        <zone h='6905' w='25316' x='73418' y='15238' id='7' mode='checkdropdown' name='F1 - Anteil nach Bewegungstagen' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:wave:nk]' type-v2='filter' values='database' />
+        <zone h='6905' w='25316' x='73418' y='22619' id='8' mode='checkdropdown' name='F1 - Anteil nach Bewegungstagen' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:country:nk]' type-v2='filter' values='database' />
+        <zone h='6905' w='25316' x='73418' y='30000' id='9' mode='checkdropdown' name='F1 - Anteil nach Bewegungstagen' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:sex:nk]' type-v2='filter' values='database' />
+        <zone h='6905' w='25316' x='73418' y='37381' id='10' mode='checkdropdown' name='F1 - Anteil nach Bewegungstagen' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:age_group:nk]' type-v2='filter' values='database' />
+        <zone forceUpdate='true' h='52976' w='25316' x='73418' y='45833' id='11' type-v2='text'><formatted-text><run fontsize='13' bold='true' fontcolor='#333333'>Was zeigt die Grafik?&#10;</run><run fontsize='12' fontcolor='#333333'>Der Anteil sinkt von </run><run fontsize='12' fontcolor='#333333' bold='true'>28 % bei 0 Tagen</run><run fontsize='12' fontcolor='#333333'> auf </run><run fontsize='12' fontcolor='#333333' bold='true'>20-21 % bei 5-6 Tagen</run><run fontsize='12' fontcolor='#333333'> und steigt bei </run><run fontsize='12' fontcolor='#333333' bold='true'>7 Tagen wieder auf 22 %</run><run fontsize='12' fontcolor='#333333'>.&#10;&#10;Der Zusammenhang ist nicht gleichmäßig, sondern leicht </run><run fontsize='12' fontcolor='#333333' bold='true'>U-förmig</run><run fontsize='12' fontcolor='#333333'>: Wer gar nicht und wer jeden Tag aktiv ist, war häufiger schon betrunken als die Gruppe dazwischen.&#10;&#10;Die grauen Balken zeigen: alle Stufen sind mit vielen Befragten belegt - kein Zufall kleiner Gruppen.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
       </zones>
     </dashboard>
     <dashboard name='4 · F2 Alter und Geschlecht'>
@@ -854,18 +854,18 @@
       <zones>
         <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0' />
                 <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>F2 · Das Alter wirkt viel stärker als die Bewegung</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>Derselbe Verlauf getrennt nach Altersgruppe (Panels) und Geschlecht (Linien)</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
-        <zone h='87500' w='70886' x='1266' y='11310' id='4' name='F2 – Alter und Geschlecht'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+        <zone h='87500' w='70886' x='1266' y='11310' id='4' name='F2 - Alter und Geschlecht'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
         <zone forceUpdate='true' h='3571' w='25316' x='73418' y='11310' id='5' type-v2='text'><formatted-text><run fontsize='12' bold='true' fontcolor='#333333'>Filter</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
-        <zone h='6905' w='25316' x='73418' y='15238' id='6' mode='checkdropdown' name='F2 – Alter und Geschlecht' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:wave:nk]' type-v2='filter' values='database' />
-        <zone h='6905' w='25316' x='73418' y='22619' id='7' mode='checkdropdown' name='F2 – Alter und Geschlecht' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:country:nk]' type-v2='filter' values='database' />
-        <zone forceUpdate='true' h='67857' w='25316' x='73418' y='30952' id='8' type-v2='text'><formatted-text><run fontsize='13' bold='true' fontcolor='#333333'>Was zeigt die Grafik?&#10;</run><run fontsize='12' fontcolor='#333333'>Der </run><run fontsize='12' fontcolor='#333333' bold='true'>Alterseffekt ist deutlich größer</run><run fontsize='12' fontcolor='#333333'> als der Bewegungseffekt: ca. </run><run fontsize='12' fontcolor='#333333' bold='true'>6–9 %</run><run fontsize='12' fontcolor='#333333'> (11 J.), </run><run fontsize='12' fontcolor='#333333' bold='true'>16–21 %</run><run fontsize='12' fontcolor='#333333'> (13 J.) und </run><run fontsize='12' fontcolor='#333333' bold='true'>42–45 %</run><run fontsize='12' fontcolor='#333333'> (15 J.).&#10;&#10;Innerhalb jeder Altersgruppe ist der Verlauf fast flach, mit leicht erhöhten Rändern (0 und 7 Tage). Der fallende Trend aus F1 entsteht also zum Teil, weil ältere Jugendliche weniger Sport treiben und häufiger getrunken haben (Simpson-ähnlicher Effekt).&#10;&#10;</run><run fontsize='12' fontcolor='#1f77b4' bold='true'>Jungen</run><run fontsize='12' fontcolor='#333333'> liegen durchweg höher; bei </run><run fontsize='12' fontcolor='#d95f02' bold='true'>Mädchen</run><run fontsize='12' fontcolor='#333333'> sinkt der Anteil mit mehr Bewegung stärker (28 % → 17 %), bei Jungen kaum (28 % → 23–25 %).</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+        <zone h='6905' w='25316' x='73418' y='15238' id='6' mode='checkdropdown' name='F2 - Alter und Geschlecht' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:wave:nk]' type-v2='filter' values='database' />
+        <zone h='6905' w='25316' x='73418' y='22619' id='7' mode='checkdropdown' name='F2 - Alter und Geschlecht' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:country:nk]' type-v2='filter' values='database' />
+        <zone forceUpdate='true' h='67857' w='25316' x='73418' y='30952' id='8' type-v2='text'><formatted-text><run fontsize='13' bold='true' fontcolor='#333333'>Was zeigt die Grafik?&#10;</run><run fontsize='12' fontcolor='#333333'>Der </run><run fontsize='12' fontcolor='#333333' bold='true'>Alterseffekt ist deutlich größer</run><run fontsize='12' fontcolor='#333333'> als der Bewegungseffekt: ca. </run><run fontsize='12' fontcolor='#333333' bold='true'>6-9 %</run><run fontsize='12' fontcolor='#333333'> (11 J.), </run><run fontsize='12' fontcolor='#333333' bold='true'>16-21 %</run><run fontsize='12' fontcolor='#333333'> (13 J.) und </run><run fontsize='12' fontcolor='#333333' bold='true'>42-45 %</run><run fontsize='12' fontcolor='#333333'> (15 J.).&#10;&#10;Innerhalb jeder Altersgruppe ist der Verlauf fast flach, mit leicht erhöhten Rändern (0 und 7 Tage). Der fallende Trend aus F1 entsteht also zum Teil, weil ältere Jugendliche weniger Sport treiben und häufiger getrunken haben (Simpson-ähnlicher Effekt).&#10;&#10;</run><run fontsize='12' fontcolor='#1f77b4' bold='true'>Jungen</run><run fontsize='12' fontcolor='#333333'> liegen durchweg höher; bei </run><run fontsize='12' fontcolor='#d95f02' bold='true'>Mädchen</run><run fontsize='12' fontcolor='#333333'> sinkt der Anteil mit mehr Bewegung stärker (28 % -&gt; 17 %), bei Jungen kaum (28 % -&gt; 23-25 %).</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
       </zones>
     </dashboard>
     <dashboard name='5 · F3 Länder 2018'>
       <style />
       <size maxheight='840' maxwidth='1580' minheight='840' minwidth='1580' sizing-mode='fixed' />
       <datasources><datasource caption='HBSC Befragte (aggregiert)' name='federated.hbrpoig8f1cbfno6b9m80o2rak1v' /></datasources><datasource-dependencies datasource='federated.hbrpoig8f1cbfno6b9m80o2rak1v'>
-            <column caption='Anteil „schon einmal betrunken“' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
+            <column caption='Anteil &quot;schon einmal betrunken&quot;' datatype='real' default-format='p0.0%' name='[Calculation_1000000000000000001]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([n_drunk]) / SUM([n])' /></column>
             <column caption='Altersgruppe' datatype='string' name='[age_group]' role='dimension' type='nominal' />
             <column caption='Befragte' datatype='integer' name='[n]' role='measure' type='quantitative' />
             <column caption='Befragte schon betrunken' datatype='integer' name='[n_drunk]' role='measure' type='quantitative' />
@@ -878,30 +878,30 @@
           </datasource-dependencies>
       <zones>
         <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0' />
-                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>F3 · Länder unterscheiden sich beim Alkohol stark – bei Bewegung kaum</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>Je Land/Region 2018: Ø Bewegungstage (x) vs. Anteil „schon einmal betrunken“ (y); Punktgröße = Fallzahl</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
-        <zone h='87500' w='51899' x='1266' y='11310' id='4' name='F3 – Länder Streudiagramm'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
-        <zone h='46429' w='44620' x='54114' y='11310' id='5' name='F3 – Karte'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
-        <zone h='6905' w='14557' x='54114' y='58571' id='6' mode='dropdown' name='F3 – Länder Streudiagramm' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:wave:nk]' type-v2='filter' values='database' />
-        <zone h='6905' w='14557' x='69177' y='58571' id='7' mode='checkdropdown' name='F3 – Länder Streudiagramm' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:age_group:nk]' type-v2='filter' values='database' />
-        <zone h='6905' w='14494' x='84241' y='58571' id='8' mode='checkdropdown' name='F3 – Länder Streudiagramm' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:sex:nk]' type-v2='filter' values='database' />
-        <zone h='6548' w='44620' x='54114' y='66071' id='9' name='F3 – Karte' pane-specification-id='0' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[usr:Calculation_1000000000000000001:qk]' type-v2='color' />
-        <zone forceUpdate='true' h='25595' w='44620' x='54114' y='73214' id='10' type-v2='text'><formatted-text><run fontsize='13' bold='true' fontcolor='#333333'>Was zeigt die Grafik?&#10;</run><run fontsize='12' fontcolor='#333333'>Beim Alkohol streuen die Länder </run><run fontsize='12' fontcolor='#333333' bold='true'>sehr stark (3 % bis 34 %)</run><run fontsize='12' fontcolor='#333333'>, bei Bewegung nur wenig (3,0–4,9 Tage). Nur </run><run fontsize='12' fontcolor='#333333' bold='true'>schwacher positiver Zusammenhang (r ≈ 0,18)</run><run fontsize='12' fontcolor='#333333'>: mehr Bewegung heißt nicht weniger Alkohol.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>Oben: </run><run fontsize='12' fontcolor='#333333'>Finnland (34 %), Georgien (33 %), Bulgarien (29 %).  </run><run fontsize='12' fontcolor='#333333' bold='true'>Unten: </run><run fontsize='12' fontcolor='#333333'>Kasachstan (3 %), Aserbaidschan, Island (je 5 %), Israel (7 %). Island: wenig Alkohol bei überdurchschnittlicher Bewegung. Kleine Stichproben (Finnland n ≈ 980, Grönland n ≈ 1.100) sind weniger verlässlich.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>F3 · Länder unterscheiden sich beim Alkohol stark - bei Bewegung kaum</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>Je Land/Region 2018: Ø Bewegungstage (x) vs. Anteil &quot;schon einmal betrunken&quot; (y); Punktgröße = Fallzahl</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
+        <zone h='87500' w='51899' x='1266' y='11310' id='4' name='F3 - Länder Streudiagramm'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+        <zone h='46429' w='44620' x='54114' y='11310' id='5' name='F3 - Karte'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+        <zone h='6905' w='14557' x='54114' y='58571' id='6' mode='dropdown' name='F3 - Länder Streudiagramm' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:wave:nk]' type-v2='filter' values='database' />
+        <zone h='6905' w='14557' x='69177' y='58571' id='7' mode='checkdropdown' name='F3 - Länder Streudiagramm' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:age_group:nk]' type-v2='filter' values='database' />
+        <zone h='6905' w='14494' x='84241' y='58571' id='8' mode='checkdropdown' name='F3 - Länder Streudiagramm' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[none:sex:nk]' type-v2='filter' values='database' />
+        <zone h='6548' w='44620' x='54114' y='66071' id='9' name='F3 - Karte' pane-specification-id='0' param='[federated.hbrpoig8f1cbfno6b9m80o2rak1v].[usr:Calculation_1000000000000000001:qk]' type-v2='color' />
+        <zone forceUpdate='true' h='25595' w='44620' x='54114' y='73214' id='10' type-v2='text'><formatted-text><run fontsize='13' bold='true' fontcolor='#333333'>Was zeigt die Grafik?&#10;</run><run fontsize='12' fontcolor='#333333'>Beim Alkohol streuen die Länder </run><run fontsize='12' fontcolor='#333333' bold='true'>sehr stark (3 % bis 34 %)</run><run fontsize='12' fontcolor='#333333'>, bei Bewegung nur wenig (3,0-4,9 Tage). Nur </run><run fontsize='12' fontcolor='#333333' bold='true'>schwacher positiver Zusammenhang (r ca. 0,18)</run><run fontsize='12' fontcolor='#333333'>: mehr Bewegung heißt nicht weniger Alkohol.&#10;</run><run fontsize='12' fontcolor='#333333' bold='true'>Oben: </run><run fontsize='12' fontcolor='#333333'>Finnland (34 %), Georgien (33 %), Bulgarien (29 %).  </run><run fontsize='12' fontcolor='#333333' bold='true'>Unten: </run><run fontsize='12' fontcolor='#333333'>Kasachstan (3 %), Aserbaidschan, Island (je 5 %), Israel (7 %). Island: wenig Alkohol bei überdurchschnittlicher Bewegung. Kleine Stichproben (Finnland n ca. 980, Grönland n ca. 1.100) sind weniger verlässlich.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
       </zones>
     </dashboard>
-    <dashboard name='6 · F4 Entwicklung 2001–2018'>
+    <dashboard name='6 · F4 Entwicklung 2001-2018'>
       <style />
       <size maxheight='840' maxwidth='1580' minheight='840' minwidth='1580' sizing-mode='fixed' />
-      <datasources><datasource caption='HBSC Trend 2001–2018 (30 Länder)' name='federated.yr3xkxwnrek8pk3yr9oudocuzren' /></datasources><datasource-dependencies datasource='federated.yr3xkxwnrek8pk3yr9oudocuzren'>
+      <datasources><datasource caption='HBSC Trend 2001-2018 (30 Länder)' name='federated.yr3xkxwnrek8pk3yr9oudocuzren' /></datasources><datasource-dependencies datasource='federated.yr3xkxwnrek8pk3yr9oudocuzren'>
             <column caption='Land' datatype='string' name='[country]' role='dimension' type='nominal' />
             <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
       <zones>
         <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0' />
-                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>F4 · Alkoholerfahrung halbiert sich seit 2001 – Bewegung bleibt stabil</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>30 Länder mit vollständiger Zeitreihe (alle 3 Altersgruppen in allen 5 Wellen), je Land über Altersgruppen n-gewichtet</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
-        <zone h='66667' w='48418' x='1266' y='11310' id='4' name='F4 – Trend Bewegung'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
-        <zone h='66667' w='48418' x='50316' y='11310' id='5' name='F4 – Trend Betrunken'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
-        <zone h='6905' w='16456' x='82278' y='79167' id='6' mode='checkdropdown' name='F4 – Trend Betrunken' param='[federated.yr3xkxwnrek8pk3yr9oudocuzren].[none:country:nk]' type-v2='filter' values='database' />
-        <zone forceUpdate='true' h='19643' w='80063' x='1266' y='79167' id='7' type-v2='text'><formatted-text><run fontsize='13' bold='true' fontcolor='#333333'>Was zeigt die Grafik?&#10;</run><run fontsize='12' fontcolor='#333333'>Der Anteil „schon einmal betrunken“ </run><run fontsize='12' fontcolor='#333333' bold='true'>sinkt in allen 30 Ländern</run><run fontsize='12' fontcolor='#333333'> (Ø </run><run fontsize='12' fontcolor='#333333' bold='true'>31 % → 16 %</run><run fontsize='12' fontcolor='#333333'>, Median −13 Prozentpunkte); der Rückgang beschleunigt sich zwischen 2010 und 2014. Am stärksten: Grönland (−34), Finnland (−30), England (−28), Wales (−26); am schwächsten: Nordmazedonien (−1), Kroatien (−3).&#10;Die Bewegung bleibt </run><run fontsize='12' fontcolor='#333333' bold='true'>nahezu stabil</run><run fontsize='12' fontcolor='#333333'> (Ø 3,8 → 4,0 Tage; in 24 von 30 Ländern leicht gestiegen) – sie taugt daher nicht als Erklärung für den starken Alkoholrückgang.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>F4 · Alkoholerfahrung halbiert sich seit 2001 - Bewegung bleibt stabil</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>30 Länder mit vollständiger Zeitreihe (alle 3 Altersgruppen in allen 5 Wellen), je Land über Altersgruppen n-gewichtet</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
+        <zone h='66667' w='48418' x='1266' y='11310' id='4' name='F4 - Trend Bewegung'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+        <zone h='66667' w='48418' x='50316' y='11310' id='5' name='F4 - Trend Betrunken'><zone-style><format attr='margin' value='4' /><format attr='border-color' value='#e0e0e0' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style></zone>
+        <zone h='6905' w='16456' x='82278' y='79167' id='6' mode='checkdropdown' name='F4 - Trend Betrunken' param='[federated.yr3xkxwnrek8pk3yr9oudocuzren].[none:country:nk]' type-v2='filter' values='database' />
+        <zone forceUpdate='true' h='19643' w='80063' x='1266' y='79167' id='7' type-v2='text'><formatted-text><run fontsize='13' bold='true' fontcolor='#333333'>Was zeigt die Grafik?&#10;</run><run fontsize='12' fontcolor='#333333'>Der Anteil &quot;schon einmal betrunken&quot; </run><run fontsize='12' fontcolor='#333333' bold='true'>sinkt in allen 30 Ländern</run><run fontsize='12' fontcolor='#333333'> (Ø </run><run fontsize='12' fontcolor='#333333' bold='true'>31 % -&gt; 16 %</run><run fontsize='12' fontcolor='#333333'>, Median −13 Prozentpunkte); der Rückgang beschleunigt sich zwischen 2010 und 2014. Am stärksten: Grönland (−34), Finnland (−30), England (−28), Wales (−26); am schwächsten: Nordmazedonien (−1), Kroatien (−3).&#10;Die Bewegung bleibt </run><run fontsize='12' fontcolor='#333333' bold='true'>nahezu stabil</run><run fontsize='12' fontcolor='#333333'> (Ø 3,8 -&gt; 4,0 Tage; in 24 von 30 Ländern leicht gestiegen) - sie taugt daher nicht als Erklärung für den starken Alkoholrückgang.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
       </zones>
     </dashboard>
     <dashboard name='7 · Fazit'>
@@ -910,16 +910,16 @@
       <datasources />
       <zones>
         <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0' />
-                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>Fazit · Was nehmen wir mit?</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>Zusammenfassung der Erkenntnisse aus F1–F4 für die Explanation Phase</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
-        <zone forceUpdate='true' h='55952' w='23655' x='1266' y='11905' id='4' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Alter dominiert&#10;</run><run fontsize='30' bold='true' fontcolor='#d95f02'>6 % → 43 %&#10;</run><run fontsize='12' fontcolor='#333333'>Der Anteil „schon einmal betrunken“ steigt von ca. 6 % (11 J.) auf ca. 43 % (15 J.). Der Bewegungseffekt ist klein – Alter muss immer mitgezeigt werden (Simpson-ähnlicher Effekt in F1).</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+                <zone forceUpdate='true' h='9286' w='97468' x='1266' y='952' id='3' type-v2='text'><formatted-text><run fontsize='22' bold='true' fontcolor='#333333'>Fazit · Was nehmen wir mit?</run><run>&#10;</run><run fontsize='12' fontcolor='#666666'>Zusammenfassung der Erkenntnisse aus F1-F4 für die Explanation Phase</run></formatted-text><zone-style><format attr='margin' value='4' /></zone-style></zone>
+        <zone forceUpdate='true' h='55952' w='23655' x='1266' y='11905' id='4' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Alter dominiert&#10;</run><run fontsize='30' bold='true' fontcolor='#d95f02'>6 % -&gt; 43 %&#10;</run><run fontsize='12' fontcolor='#333333'>Der Anteil &quot;schon einmal betrunken&quot; steigt von ca. 6 % (11 J.) auf ca. 43 % (15 J.). Der Bewegungseffekt ist klein - Alter muss immer mitgezeigt werden (Simpson-ähnlicher Effekt in F1).</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
         <zone forceUpdate='true' h='55952' w='23655' x='25870' y='11905' id='5' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Kein linearer Zusammenhang&#10;</run><run fontsize='30' bold='true' fontcolor='#1f77b4'>U-Form&#10;</run><run fontsize='12' fontcolor='#333333'>Bewegung und Alkoholerfahrung hängen U-förmig zusammen (Ränder 0 und 7 Tage erhöht). Bei Mädchen ist der schützende Trend deutlicher als bei Jungen.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
-        <zone forceUpdate='true' h='55952' w='23655' x='50475' y='11905' id='6' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Länder: Alkohol ja, Bewegung kaum&#10;</run><run fontsize='30' bold='true' fontcolor='#1f77b4'>r ≈ 0,18&#10;</run><run fontsize='12' fontcolor='#333333'>Auf Länderebene kein klarer Zusammenhang. Auffällig: Finnland, Georgien, Bulgarien (hoch), Island, Kasachstan (niedrig).</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
-        <zone forceUpdate='true' h='55952' w='23655' x='75079' y='11905' id='7' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Starker Zeittrend&#10;</run><run fontsize='30' bold='true' fontcolor='#d62728'>31 % → 16 %&#10;</run><run fontsize='12' fontcolor='#333333'>Alkoholerfahrung sinkt seit 2001 in allen 30 Vergleichsländern, besonders nach 2010; die Bewegung bleibt etwa gleich. Interessantester Befund für die Explanation Phase.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
-        <zone forceUpdate='true' h='28571' w='97468' x='1266' y='70238' id='8' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Einschränkungen&#10;</run><run fontsize='12' fontcolor='#333333'>Die Daten sind ungewichtet und die Befragten wechseln je Welle (kein Panel). „Schon einmal betrunken“ bezieht sich auf das ganze Leben, Bewegung auf die letzte Woche – es sind keine ursächlichen Aussagen möglich.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#fbf4ee' /></zone-style></zone>
+        <zone forceUpdate='true' h='55952' w='23655' x='50475' y='11905' id='6' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Länder: Alkohol ja, Bewegung kaum&#10;</run><run fontsize='30' bold='true' fontcolor='#1f77b4'>r ca. 0,18&#10;</run><run fontsize='12' fontcolor='#333333'>Auf Länderebene kein klarer Zusammenhang. Auffällig: Finnland, Georgien, Bulgarien (hoch), Island, Kasachstan (niedrig).</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+        <zone forceUpdate='true' h='55952' w='23655' x='75079' y='11905' id='7' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Starker Zeittrend&#10;</run><run fontsize='30' bold='true' fontcolor='#d62728'>31 % -&gt; 16 %&#10;</run><run fontsize='12' fontcolor='#333333'>Alkoholerfahrung sinkt seit 2001 in allen 30 Vergleichsländern, besonders nach 2010; die Bewegung bleibt etwa gleich. Interessantester Befund für die Explanation Phase.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#f4f7fb' /></zone-style></zone>
+        <zone forceUpdate='true' h='28571' w='97468' x='1266' y='70238' id='8' type-v2='text'><formatted-text><run fontsize='14' bold='true' fontcolor='#333333'>Einschränkungen&#10;</run><run fontsize='12' fontcolor='#333333'>Die Daten sind ungewichtet und die Befragten wechseln je Welle (kein Panel). &quot;Schon einmal betrunken&quot; bezieht sich auf das ganze Leben, Bewegung auf die letzte Woche - es sind keine ursächlichen Aussagen möglich.</run></formatted-text><zone-style><format attr='margin' value='4' /><format attr='background-color' value='#fbf4ee' /></zone-style></zone>
       </zones>
     </dashboard>
     <dashboard name='Story · HBSC Bewegung und Alkohol' type='storyboard'>
-      <layout-options><title><formatted-text><run fontsize='18' bold='true'>Bewegung und Alkohol bei Jugendlichen – HBSC 2001–2018</run></formatted-text></title></layout-options>
+      <layout-options><title><formatted-text><run fontsize='18' bold='true'>Bewegung und Alkohol bei Jugendlichen - HBSC 2001-2018</run></formatted-text></title></layout-options>
       <style />
       <size maxheight='1000' maxwidth='1600' minheight='1000' minwidth='1600' sizing-mode='fixed' />
       <zones>
@@ -931,11 +931,11 @@
               <flipboard active-id='1' nav-type='caption' show-nav-arrows='true'>
                 <story-points>
                   <story-point caption='Rund 1 Mio. Jugendliche, 5 Wellen, 47 Länder' captured-sheet='1 · Datensatz' id='1' />
-                  <story-point caption='Fragen F1–F4 und Datenaufbereitung' captured-sheet='2 · Fragen und Aufbereitung' id='2' />
+                  <story-point caption='Fragen F1-F4 und Datenaufbereitung' captured-sheet='2 · Fragen und Aufbereitung' id='2' />
                   <story-point caption='F1: Bewegung und Alkohol hängen nur leicht (U-förmig) zusammen' captured-sheet='3 · F1 Bewegung und Alkohol' id='3' />
                   <story-point caption='F2: Das Alter wirkt viel stärker als die Bewegung' captured-sheet='4 · F2 Alter und Geschlecht' id='4' />
-                  <story-point caption='F3: Länder unterscheiden sich beim Alkohol stark – bei Bewegung kaum' captured-sheet='5 · F3 Länder 2018' id='5' />
-                  <story-point caption='F4: Alkoholerfahrung halbiert sich seit 2001 – Bewegung bleibt stabil' captured-sheet='6 · F4 Entwicklung 2001–2018' id='6' />
+                  <story-point caption='F3: Länder unterscheiden sich beim Alkohol stark - bei Bewegung kaum' captured-sheet='5 · F3 Länder 2018' id='5' />
+                  <story-point caption='F4: Alkoholerfahrung halbiert sich seit 2001 - Bewegung bleibt stabil' captured-sheet='6 · F4 Entwicklung 2001-2018' id='6' />
                   <story-point caption='Fazit und Einschränkungen' captured-sheet='7 · Fazit' id='7' />
                 </story-points>
               </flipboard>
@@ -952,67 +952,67 @@
     </dashboard>
   </dashboards>
   <windows source-height='72'>
-    <window class='worksheet' name='Datensatz – Befragte je Welle'>
+    <window class='worksheet' name='Datensatz - Befragte je Welle'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='Datensatz – Größe je Welle'>
+    <window class='worksheet' name='Datensatz - Größe je Welle'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='Datensatz – Variablen je Welle'>
+    <window class='worksheet' name='Datensatz - Variablen je Welle'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='Datensatz – Attributtypen'>
+    <window class='worksheet' name='Datensatz - Attributtypen'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='F1 – Anteil nach Bewegungstagen'>
+    <window class='worksheet' name='F1 - Anteil nach Bewegungstagen'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='F1 – Befragte je Bewegungstag'>
+    <window class='worksheet' name='F1 - Befragte je Bewegungstag'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='F2 – Alter und Geschlecht'>
+    <window class='worksheet' name='F2 - Alter und Geschlecht'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='F3 – Länder Streudiagramm'>
+    <window class='worksheet' name='F3 - Länder Streudiagramm'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='F3 – Karte'>
+    <window class='worksheet' name='F3 - Karte'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='F4 – Trend Bewegung'>
+    <window class='worksheet' name='F4 - Trend Bewegung'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
       </cards>
     </window>
-    <window class='worksheet' name='F4 – Trend Betrunken'>
+    <window class='worksheet' name='F4 - Trend Betrunken'>
       <cards>
         <edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge>
         <edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge>
@@ -1038,7 +1038,7 @@
       <viewpoints />
       <active id='-1' />
     </window>
-    <window class='dashboard' name='6 · F4 Entwicklung 2001–2018'>
+    <window class='dashboard' name='6 · F4 Entwicklung 2001-2018'>
       <viewpoints />
       <active id='-1' />
     </window>
